@@ -1,0 +1,26 @@
+/* Temporary image sizing - Full Clock */
+
+#reloj-titulo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+#fecha-caja img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+#mensaje-caja img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+#volver img#obscuro,
+#volver img#claro {
+    width: 25px !important;
+    height: 25px !important;
+    object-fit: contain;
+}
