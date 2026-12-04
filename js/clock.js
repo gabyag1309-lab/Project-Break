@@ -3,6 +3,7 @@ const elementoMinutos = document.getElementById("minutos");
 const elementoSegundos = document.getElementById("segundos");
 const elementoFecha = document.getElementById("elementoFecha");
 const saludo = document.getElementById("saludo");
+const mensaje = document.getElementById("mensaje");
 
 function actualizarReloj(){
     const time = new Date();
