@@ -15,19 +15,34 @@ function actualizarReloj(){
     const fecha = time.toLocaleDateString("es-ES");
 
     elementoFecha.textContent = fecha;
-if (time.getHours() < 5) {
-    saludo.textContent = "Aun puedes dormir";
-    mensaje.textContent = "¿Qué haces despierto a estas horas?";
- } else if (time.getHours() < 12) {
-    saludo.textContent = "Buenos días";
-    mensaje.textContent = "El cáfe no se va a preprar solo. Triste, pero cierto.";
- } else if (time.getHours() < 18) {
-    saludo.textContent = "Buenas tardes";
-    mensaje.textContent = "Recuerda hidratarte y finjir que tienes todo bajo control.";
- } else {
-    saludo.textContent = "Buenas noches";
-    mensaje.textContent = "Lo que queda es problema para el tu de mañana. Descansa.";
- }
+   if (time.getHours() < 5) {
+      saludo.textContent = "Aún puedes dormir";
+
+      if (mensaje) {
+         mensaje.textContent = "¿Qué haces despierto a estas horas?";
+      }
+
+   } else if (time.getHours() < 12) {
+      saludo.textContent = "Buenos días";
+
+      if (mensaje) {
+         mensaje.textContent = "El café no se va a preparar solo. Triste, pero cierto.";
+      }
+
+   } else if (time.getHours() < 18) {
+      saludo.textContent = "Buenas tardes";
+
+      if (mensaje) {
+         mensaje.textContent = "Recuerda hidratarte y fingir que tienes todo bajo control.";
+      }
+
+   } else {
+      saludo.textContent = "Buenas noches";
+
+      if (mensaje) {
+         mensaje.textContent = "Lo que queda es problema para el tú de mañana. Descansa.";
+      }
+   }
 }
 
 actualizarReloj();
