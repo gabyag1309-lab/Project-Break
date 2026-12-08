@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/links.css">
+    <title>Mis links</title>
+</head>
+
+<body>
+
+    <main id="dashboard">
+
+         <header id="header">
+            <a href="../index.html">Volver</a>
+            <a href="./clock.html">Reloj digital</a>
+            <a href="./password.html">Generador de contraseña</a>
+            <a href="./weather.html">Tiempo</a>
+            <a href="./links.html">Links</a>
+         </header>
+
+        <section id="caja-links">
+
+            <div id="titulo">
+                <h2>Mis links</h2>
+            </div>
+
+            <div id="ingresa">
+
+                <h3>Agrega un nuevo link</h3>
+
+                <label for="link-nombre">Título</label>
+                <input id="link-nombre" type="text" placeholder="Ej. Google">
+
+                <label for="link-space">URL</label>
+                <input id="link-space" type="url" placeholder="https://www.google.com">
+
+                <button id="agregar-link" type="button">
+                    + Add Link
+                </button>
+
+            </div>
+
+            <div id="guardados">
+
+                <h3>Mis links (<span id="contador-links">0</span>)</h3>
+
+                <div id="links-guardados"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../js/links.js"></script>
+    <script src="./js/background.js"></script>
+    <script src="../js/background.js"></script>
+</body>
+</html>

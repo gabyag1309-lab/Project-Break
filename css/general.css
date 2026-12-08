@@ -1,0 +1,94 @@
+/* ========================================
+   PROJECT BREAK - GLOBAL DESIGN SYSTEM
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+
+    /* COLOR PALETTE */
+
+    --cloud-lavender: #E7E5EE;
+    --frosted-lilac: #D0D0E0;
+    --ice-blue: #C0D0E0;
+    --glacier-blue: #A0BDDD;
+
+    --ocean-blue: #3F6E9D;
+    --midnight-navy: #172C48;
+
+    --snow-white: #F7F6FA;
+    --dusk-rose: #E8C9C8;
+    --misty-blue: #A9B6C8;
+
+
+    /* TYPOGRAPHY */
+
+    --font-primary: 'Inter', sans-serif;
+    --font-heading: 'Manrope', sans-serif;
+
+
+    /* GLASS EFFECTS */
+
+    --glass-background: rgba(247, 246, 250, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.75);
+
+    /* SHADOWS */
+
+    --card-shadow: 0 8px 30px rgba(35, 75, 110, 0.08);
+
+    /* BORDER RADIUS */
+
+    --radius-card: 20px;
+    --radius-button: 12px;
+}
+
+
+/* ========================================
+   GLOBAL TYPOGRAPHY
+======================================== */
+
+body {
+    font-family: var(--font-primary);
+    color: var(--midnight-navy);
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+}
+
+
+/* ========================================
+   1. PAGE BACKGROUND
+======================================== */
+
+body {
+    min-height: 100vh;
+    background-color: var(--ice-blue);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    padding: 30px;
+}
+
+/* ========================================
+   2. MAIN DASHBOARD CONTAINER
+======================================== */
+
+#dashboard {
+    width: 100%;
+    max-width: 1350px;
+    min-height: 85vh;
+    margin: 0 auto;
+
+    padding: 35px;
+
+    background: var(--glass-background);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid var(--glass-border);
+    border-radius: 30px;
+
+    box-shadow: var(--card-shadow);
+}
