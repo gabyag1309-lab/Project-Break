@@ -34,7 +34,7 @@
 
     /* SHADOWS */
 
-    --card-shadow: 0 8px 30px rgba(35, 75, 110, 0.08);
+    --card-shadow: 0 12px 40px rgba(23, 44, 72, 0.18);
 
     /* BORDER RADIUS */
 
@@ -69,6 +69,9 @@ body {
     background-attachment: fixed;
     background-repeat: no-repeat;
     padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 /* ========================================
@@ -77,18 +80,114 @@ body {
 
 #dashboard {
     width: 100%;
-    max-width: 1350px;
-    min-height: 85vh;
+    max-width: 1200px;
+    min-height: 700px;
     margin: 0 auto;
-
     padding: 35px;
-
     background: var(--glass-background);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-
     border: 1px solid var(--glass-border);
     border-radius: 30px;
-
     box-shadow: var(--card-shadow);
+}
+
+
+/* ========================================
+   2. HEADER - GLOBAL NAVIGATION
+======================================== */
+
+/* Main header container */
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 60px;
+    padding: 5px 10px;
+    margin-bottom: 30px;
+    background: var(--glass-background);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--card-shadow);
+}
+
+
+/* ========================================
+   3. HEADER - BACK BUTTON
+======================================== */
+
+/* Back button link */
+.header-back a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--midnight-navy);
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Back button text */
+.header-back span {
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* Back button hover */
+.header-back a:hover {
+    transform: translateY(-3px);
+    color: var(--ocean-blue);
+}
+
+
+/* ========================================
+   4. HEADER - NAVIGATION ICONS
+======================================== */
+
+/* Navigation container */
+.header-navigation {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Navigation links */
+.header-navigation a {
+    display: flex;
+    align-items: center;
+    color: var(--midnight-navy);
+    text-decoration: none;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Navigation hover */
+.header-navigation a:hover {
+    transform: translateY(-3px);
+    color: var(--ocean-blue);
+}
+
+/* Header icons sizing and shadow */
+#relojimg,
+#llaveimg,
+#tiempoimg,
+#linkimg,
+#volverimg,
+#header img {
+    display: flex;
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 3px rgba(23, 44, 72, 0.18));
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+/* NAVIGATION LABELS */
+.header-navigation span {
+    font-family: var(--font-heading);
+    font-size: 16px; /* ← Este valor controla el tamaño */
+    font-weight: 700;
+    letter-spacing: 0.2px;
 }
