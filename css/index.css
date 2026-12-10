@@ -1,9 +1,139 @@
-/* Temporary image sizing - Dashboard */
+
+/* ========================================
+   PROJECT BREAK - DASHBOARD
+   INDEX.CSS
+======================================== */
+
+
+/* ========================================
+   1. DASHBOARD - MAIN GRID
+======================================== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+/* MAIN CARDS */
+
+.dashboard-grid > section {
+    min-width: 0;
+    background: var(--glass-background);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-card);
+    padding: 25px;
+    box-shadow: var(--card-shadow);
+}
+
+
+/* ========================================
+   2. CLOCK CARD
+======================================== */
+
+#reloj-compacto {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+}
+
+/* CLOCK TITLE */
+
+#reloj-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+}
+
+#reloj-titulo h2 {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--midnight-navy);
+}
 
 #reloj-titulo img {
-    width: 35px;
-    height: 35px;
+    width: 55px;
+    height: 55px;
     object-fit: contain;
+}
+
+/* CLOCK NUMBERS */
+
+#reloj-caja {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: rgba(192, 208, 224, 0.35);
+    border-radius: var(--radius-card);
+    font-family: var(--font-heading);
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--midnight-navy);
+}
+
+/* DATE AND GREETING */
+
+#reloj-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* GREETING */
+
+#mensaje-caja {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+}
+
+/* TIME OF DAY ICON */
+
+#icono-dia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#icono-dia img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* GREETING TEXT */
+
+#texto-saludo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#saludo {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--midnight-navy);
+}
+
+/* DATE */
+
+#fecha-caja {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 #fecha-caja img {
@@ -12,15 +142,774 @@
     object-fit: contain;
 }
 
-#mensaje-caja img {
-    width: 30px;
-    height: 30px;
+
+/* ========================================
+   3. WEATHER STATION CARD
+======================================== */
+
+#weather-card {
+    display: flex;
+    flex-direction: column;
+}
+
+#caja-actual {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+}
+
+/* WEATHER TITLE AND LOGO */
+
+#weather-titulo {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#weather-titulo img {
+    width: 55px;
+    height: 55px;
     object-fit: contain;
 }
 
-#obscuro,
-#claro {
-    width: 25px;
-    height: 25px;
+#weather-titulo h2 {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--midnight-navy);
+}
+
+/* WEATHER ICON */
+
+#icono-tiempo {
+    grid-column: 1;
+    grid-row: 2 / 4;
+    width: 90px;
+    height: 90px;
     object-fit: contain;
 }
+
+/* CITY AND COUNTRY */
+
+#ubicacion-clima {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#ciudad {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--midnight-navy);
+}
+
+#pais {
+    font-size: 13px;
+    color: var(--ocean-blue);
+}
+
+/* TEMPERATURE AND DESCRIPTION */
+
+#temperatura-clima {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+#temperatura {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--midnight-navy);
+}
+
+#descripcion {
+    font-size: 14px;
+    color: var(--ocean-blue);
+}
+
+/* WEATHER DETAILS */
+
+#detalles-clima {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    padding: 15px 5px;
+    margin-top: 10px;
+    background: rgba(192, 208, 224, 0.30);
+    border-radius: var(--radius-card);
+}
+
+#detalles-clima p {
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    color: var(--midnight-navy);
+}
+
+/* WEATHER ERRORS */
+
+#error-ubicacion,
+#error-api {
+    grid-column: 1 / -1;
+    font-size: 12px;
+    color: var(--ocean-blue);
+}
+
+/* FULL FORECAST LINK */
+
+#caja-actual > a {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: 5px;
+    color: var(--ocean-blue);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+#caja-actual > a:hover {
+    color: var(--midnight-navy);
+}
+
+
+/* ========================================
+   4. PASSWORD GENERATOR CARD
+======================================== */
+
+#password-generator {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+}
+
+/* PASSWORD TITLE AND LOGO */
+
+#password-titulo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#password-titulo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+#password-titulo h2 {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--midnight-navy);
+}
+
+/* SECURE PASSWORD MESSAGE */
+
+#secured-password {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ocean-blue);
+}
+
+/* PASSWORD INPUT */
+
+#password {
+    width: 100%;
+    padding: 14px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: var(--radius-button);
+    background: rgba(192, 208, 224, 0.35);
+    color: var(--midnight-navy);
+    font-family: var(--font-primary);
+    font-size: 15px;
+    outline: none;
+}
+
+#password::placeholder {
+    color: var(--misty-blue);
+}
+
+#password:focus {
+    outline: 1px solid rgba(63, 110, 157, 0.45);
+}
+
+/* PASSWORD LENGTH */
+
+#password-generator > div:not(#password-buttons) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+#password-generator label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--midnight-navy);
+}
+
+#longitud {
+    flex: 1;
+    min-width: 100px;
+    accent-color: var(--ocean-blue);
+    cursor: pointer;
+}
+
+#longitud-valor {
+    min-width: 25px;
+    font-weight: 700;
+    color: var(--ocean-blue);
+}
+
+/* PASSWORD BUTTONS CONTAINER */
+
+#password-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+}
+
+/* INDIVIDUAL BUTTONS */
+
+#password-buttons button {
+    flex: 1;
+    min-width: 0;
+    padding: 11px 6px;
+    border: none;
+    border-radius: var(--radius-button);
+    background: rgba(160, 189, 221, 0.45);
+    color: var(--midnight-navy);
+    font-family: var(--font-primary);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#password-buttons button:hover {
+    background: var(--glacier-blue);
+    transform: translateY(-2px);
+}
+
+/* PASSWORD FULL PAGE LINK */
+
+#password-generator > a {
+    align-self: flex-start;
+    color: var(--ocean-blue);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+#password-generator > a:hover {
+    color: var(--midnight-navy);
+}
+
+
+/* ========================================
+   5. USEFUL LINKS CARD
+======================================== */
+
+#caja-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+}
+
+/* LINKS TITLE AND LOGO */
+
+#links-titulo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#links-titulo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+#links-titulo h2 {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--midnight-navy);
+}
+
+/* ADD LINK FORM */
+
+#ingresa {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* INPUT GROUPS */
+
+.link-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+/* INPUT LABELS */
+
+.link-field label {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--midnight-navy);
+}
+
+/* INPUT FIELDS */
+
+.link-field input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    font-family: var(--font-primary);
+    font-size: 13px;
+    color: var(--midnight-navy);
+    background: rgba(192, 208, 224, 0.30);
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.link-field input::placeholder {
+    color: var(--misty-blue);
+}
+
+.link-field input:focus {
+    background: rgba(255, 255, 255, 0.65);
+    border-color: var(--glacier-blue);
+    box-shadow: 0 0 0 3px rgba(160, 189, 221, 0.18);
+}
+
+/* ADD LINK BUTTON */
+
+#agregar-link {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 12px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--midnight-navy);
+    background: rgba(160, 189, 221, 0.40);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#agregar-link:hover {
+    background: var(--glacier-blue);
+    transform: translateY(-2px);
+}
+
+#agregar-link:active {
+    transform: translateY(0);
+}
+
+/* SAVED LINKS SECTION */
+
+#guardados {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#guardados h3 {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--midnight-navy);
+}
+
+#contador-links {
+    color: var(--ocean-blue);
+}
+
+/* LINKS CONTAINER */
+
+#links-guardados {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+}
+
+/* INDIVIDUAL LINK BUBBLES */
+
+.link-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    align-self: flex-start;
+    gap: 12px;
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    background: rgba(192, 208, 224, 0.25);
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0 3px 10px rgba(23, 44, 72, 0.05);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.link-item:hover {
+    background: rgba(160, 189, 221, 0.35);
+    transform: translateY(-2px);
+}
+
+/* LINK TEXT */
+
+.link-item a {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: var(--midnight-navy);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.link-item a:hover {
+    color: var(--ocean-blue);
+}
+
+/* DELETE BUTTON */
+
+.link-item .eliminar-link {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(232, 201, 200, 0.35);
+    color: var(--midnight-navy);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.link-item .eliminar-link:hover {
+    background: var(--dusk-rose);
+    transform: scale(1.1);
+}
+
+/* FULL LINKS PAGE LINK */
+
+#caja-links > a {
+    align-self: flex-start;
+    color: var(--ocean-blue);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+#caja-links > a:hover {
+    color: var(--midnight-navy);
+}
+
+
+/* ========================================
+   6. RESPONSIVE DESIGN - TABLETS
+======================================== */
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    body {
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    #dashboard {
+        padding: 25px;
+        min-height: auto;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .dashboard-grid > section {
+        padding: 18px;
+        min-width: 0;
+    }
+
+    /* HEADER */
+
+    #header {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .header-navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    /* CLOCK */
+
+    #reloj-caja {
+        font-size: 34px;
+        gap: 7px;
+        padding: 12px 8px;
+    }
+
+    #reloj-titulo img {
+        width: 45px;
+        height: 45px;
+    }
+
+    #reloj-info {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    #icono-dia img {
+        width: 35px;
+        height: 35px;
+    }
+
+    #saludo {
+        font-size: 16px;
+    }
+
+    #fecha-caja {
+        font-size: 14px;
+    }
+
+    /* WEATHER */
+
+    #icono-tiempo {
+        max-width: 75px;
+    }
+
+    #temperatura {
+        font-size: 26px;
+    }
+
+    /* PASSWORD AND LINKS */
+
+    #password-generator input,
+    #caja-links input {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #password-generator button,
+    #caja-links button {
+        max-width: 100%;
+    }
+}
+
+
+/* ========================================
+   7. RESPONSIVE DESIGN - MOBILE PHONES
+======================================== */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+        align-items: flex-start;
+    }
+
+    #dashboard {
+        padding: 15px;
+        border-radius: 20px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .dashboard-grid > section {
+        padding: 18px;
+    }
+
+    /* HEADER */
+
+    #header {
+        padding: 10px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .header-back span {
+        font-size: 20px;
+    }
+
+    .header-navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .header-navigation a {
+        gap: 4px;
+    }
+
+    .header-navigation span {
+        font-size: 13px;
+    }
+
+    #relojimg,
+    #llaveimg,
+    #tiempoimg,
+    #linkimg,
+    #volverimg,
+    #header img {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* CLOCK */
+
+    #reloj-titulo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    #reloj-titulo h2,
+    #weather-titulo h2,
+    #password-titulo h2,
+    #links-titulo h2 {
+        font-size: 19px;
+    }
+
+    #reloj-caja {
+        font-size: clamp(25px, 9vw, 36px);
+        gap: 6px;
+        padding: 12px 5px;
+    }
+
+    #reloj-info {
+        align-items: flex-start;
+    }
+
+    #mensaje-caja {
+        gap: 7px;
+    }
+
+    #icono-dia img {
+        width: 30px;
+        height: 30px;
+    }
+
+    #saludo {
+        font-size: 14px;
+    }
+
+    #fecha-caja {
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    #fecha-caja img {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* WEATHER */
+
+    #weather-titulo img,
+    #password-titulo img,
+    #links-titulo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    #caja-actual {
+        grid-template-columns: 70px minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    #icono-tiempo {
+        width: 65px;
+        height: 65px;
+    }
+
+    #ciudad {
+        font-size: 17px;
+    }
+
+    #temperatura {
+        font-size: 24px;
+    }
+
+    #detalles-clima {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    /* PASSWORD */
+
+    #password-generator,
+    #caja-links {
+        min-width: 0;
+    }
+
+    #password-generator input {
+        width: 100%;
+    }
+
+    #password-buttons {
+        gap: 6px;
+    }
+
+    #password-buttons button {
+        padding: 10px 4px;
+        font-size: 11px;
+    }
+
+    /* USEFUL LINKS */
+
+    #ingresa {
+        grid-template-columns: 1fr;
+    }
+
+    .link-field input {
+        font-size: 14px;
+    }
+
+    #agregar-link {
+        width: 100%;
+    }
+
+    #password-generator > a,
+    #caja-links > a {
+        font-size: 13px;
+    }
+}
+
+

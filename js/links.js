@@ -16,9 +16,8 @@ function guardarLinks() {
 }
 
 // ========================================
-// CARGAR LINKS AL ABRIR LA PÁGINA
+// CARGAR Y MOSTRAR LINKS
 // ========================================
-
 
 function cargarLinks() {
 
@@ -32,20 +31,32 @@ function cargarLinks() {
 
     misLinks.forEach(function(link, indice) {
 
+        // CONTENEDOR DEL LINK
+
+        const contenedor = document.createElement("div");
+        contenedor.classList.add("link-item");
+
+        // ENLACE
+
         const nuevoLink = document.createElement("a");
         nuevoLink.textContent = link.titulo;
         nuevoLink.href = link.url;
         nuevoLink.target = "_blank";
         nuevoLink.rel = "noopener noreferrer";
 
+        // BOTÓN ELIMINAR
+
         const botonEliminar = document.createElement("button");
-        botonEliminar.textContent = "X";
+        botonEliminar.textContent = "×";
+        botonEliminar.type = "button";
+        botonEliminar.classList.add("eliminar-link");
+        botonEliminar.setAttribute("aria-label", "Eliminar " + link.titulo);
 
         botonEliminar.addEventListener("click", function() {
             eliminarLink(indice);
         });
 
-        const contenedor = document.createElement("div");
+        // AGREGAR ELEMENTOS AL CONTENEDOR
 
         contenedor.appendChild(nuevoLink);
         contenedor.appendChild(botonEliminar);
@@ -56,7 +67,6 @@ function cargarLinks() {
 
     contadorLinks.textContent = misLinks.length;
 }
-
 
 // ========================================
 // AGREGAR NUEVOS LINKS
@@ -75,7 +85,7 @@ function agregarLink() {
     }
 
     if (!url.startsWith("https://") && !url.startsWith("http://")) {
-        alert("Por favor, introduce una URL válida que comience con https:// o http://");
+        alert("Por favor, introduce una URL válida.");
         return;
     }
 
@@ -85,28 +95,26 @@ function agregarLink() {
     });
 
     guardarLinks();
-
-    const nuevoLink = document.createElement("a");
-    nuevoLink.textContent = titulo;
-    nuevoLink.href = url;
-    nuevoLink.target = "_blank";
-    nuevoLink.rel = "noopener noreferrer";
-
-    linksGuardados.appendChild(nuevoLink);
-
-    contadorLinks.textContent = misLinks.length;
+    cargarLinks();
 
     linkNombre.value = "";
     linkURL.value = "";
 }
+
+// ========================================
+// ELIMINAR LINKS
+// ========================================
 
 function eliminarLink(indice) {
 
     misLinks.splice(indice, 1);
 
     guardarLinks();
-
     cargarLinks();
 }
+
+// ========================================
+// INICIAR
+// ========================================
 
 cargarLinks();

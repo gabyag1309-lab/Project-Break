@@ -17,10 +17,9 @@
 
     <main id="dashboard">
 
-
-    <!-- ========================================
-         HEADER / NAVIGATION
-    ========================================= -->
+        <!-- ========================================
+             HEADER / NAVIGATION
+        ========================================= -->
 
         <header id="header">
 
@@ -31,7 +30,7 @@
                         alt="Volver"
                         id="volverimg"
                     >
-                    <span>Proyect Break</span>
+                    <span>Project Break</span>
                 </a>
             </div>
 
@@ -75,234 +74,260 @@
 
             </nav>
 
-         </header>
-        <h1>Welcome to Project Break</h1>
-        <p>Tu espacio personal para organizar tu día.</p>
+        </header>
 
 
         <!-- ========================================
-             1. DIGITAL CLOCK
+             DASHBOARD GRID - 4 MAIN CARDS
         ========================================= -->
 
-        <section id="reloj-compacto">
-
-            <div id="reloj-titulo">
-
-                <img
-                    src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796390601/Reloj_minimalista_azul_hielo.png"
-                    alt="Icono de reloj"
-                >
-
-                <h2>Reloj Digital</h2>
-
-            </div>
-
-            <div id="reloj-caja">
-
-                <div id="horas"></div>
-                <p>:</p>
-                <div id="minutos"></div>
-                <p>:</p>
-                <div id="segundos"></div>
-
-            </div>
-
-            <div id="fecha-caja">
-
-                <img
-                    src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796391267/%C3%8Dcono_minimalista_de_calendario_azul_marino.png"
-                    alt="Icono de calendario"
-                >
-
-                <p id="elementoFecha"></p>
-
-            </div>
-
-            <div id="mensaje-caja">
-
-                <img id="amanecer"
-                    src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796392351/%C3%8Dconos_de_amanecer_sol_atardecer_y_luna_1.png"
-                    alt="Amanecer"
-                >
-
-                <img id="sol"
-                    src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796392352/%C3%8Dconos_de_amanecer_sol_atardecer_y_luna_2.png"
-                    alt="Sol"
-                >
-
-                <img id="atardecer"
-                    src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796392354/%C3%8Dconos_de_amanecer_sol_atardecer_y_luna_3.png"
-                    alt="Atardecer"
-                >
-
-                <img id="noche"
-                    src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796392356/%C3%8Dconos_de_amanecer_sol_atardecer_y_luna_4.png"
-                    alt="Noche"
-                >
-
-                <p id="saludo"></p>
-
-            </div>
-
-            <a href="./html/clock.html">Ver reloj completo</a>
-
-        </section>
+        <div class="dashboard-grid">
 
 
-        <!-- ========================================
-             2. WEATHER STATION
-        ========================================= -->
+            <!-- ========================================
+                 1. DIGITAL CLOCK
+            ========================================= -->
 
-        <section id="caja-actual">
+            <section id="reloj-compacto">
 
-            <h2>Weather Station</h2>
+                <div id="reloj-titulo">
 
-            <img id="icono-tiempo" alt="Icono del clima">
+                    <img
+                        src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796390601/Reloj_minimalista_azul_hielo.png"
+                        alt="Icono de reloj"
+                    >
 
-            <div>
-                <h3 id="ciudad"></h3>
-                <p id="pais"></p>
-            </div>
+                    <h2>Reloj Digital</h2>
 
-            <div>
-                <p id="temperatura"></p>
-                <p id="descripcion"></p>
-            </div>
+                </div>
 
-            <div>
-                <p id="precipitacion"></p>
-                <p id="humedad"></p>
-                <p id="viento"></p>
-            </div>
+                <div id="reloj-caja">
 
-            <p id="error-ubicacion"></p>
-            <p id="error-api"></p>
+                    <div id="horas"></div>
+                    <p>:</p>
+                    <div id="minutos"></div>
+                    <p>:</p>
+                    <div id="segundos"></div>
 
-            <a href="./html/weather.html">Ver pronóstico completo</a>
-
-        </section>
+                </div>
 
 
-        <!-- ========================================
-             3. HOURLY WEATHER FORECAST
-        ========================================= -->
+                <!-- DATE AND GREETING -->
 
-        <section id="caja-pronostico">
+                <div id="reloj-info">
 
-            <div id="fecha"></div>
+                    <!-- GREETING AND MESSAGE - LEFT -->
 
-            <h2 id="pronostico">Pronóstico por horas</h2>
+                    <div id="mensaje-caja">
 
-            <div id="tarjetas"></div>
+                        <div id="icono-dia">
 
-        </section>
+                            <img
+                                id="amanecer"
+                                src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796392351/%C3%8Dconos_de_amanecer_sol_atardecer_y_luna_1.png"
+                                alt="Amanecer"
+                            >
+
+                            <img
+                                id="sol"
+                                src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796392352/%C3%8Dconos_de_amanecer_sol_atardecer_y_luna_2.png"
+                                alt="Sol"
+                            >
+
+                            <img
+                                id="atardecer"
+                                src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796392354/%C3%8Dconos_de_amanecer_sol_atardecer_y_luna_3.png"
+                                alt="Atardecer"
+                            >
+
+                            <img
+                                id="noche"
+                                src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796392356/%C3%8Dconos_de_amanecer_sol_atardecer_y_luna_4.png"
+                                alt="Noche"
+                            >
+
+                        </div>
+
+                        <div id="texto-saludo">
+
+                            <p id="saludo"></p>
+
+                        </div>
+
+                    </div>
 
 
-        <!-- ========================================
-             4. PASSWORD GENERATOR
-        ========================================= -->
+                    <!-- DATE - RIGHT -->
 
-        <section id="password-generator">
+                    <div id="fecha-caja">
 
-            <h2>Password Generator</h2>
+                        <img
+                            src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796391267/%C3%8Dcono_minimalista_de_calendario_azul_marino.png"
+                            alt="Icono de calendario"
+                        >
 
-            <p id="secured-password" hidden>
-                Contraseña segura
-            </p>
+                        <p id="elementoFecha"></p>
 
-            <input
-                type="password"
-                id="password"
-                readonly
-                placeholder="Tu contraseña aparecerá aquí"
-            >
+                    </div>
 
-            <div>
+                </div>
 
-                <label for="longitud">Longitud de la contraseña:</label>
+                <!-- <a href="./html/clock.html">Ver reloj completo</a> -->
+
+            </section>
+
+
+            <!-- ========================================
+                 2. WEATHER STATION
+            ========================================= -->
+
+            <section id="weather-card">
+
+                <section id="caja-actual">
+
+                    <div id="weather-titulo">
+                        <img
+                            src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796391552/Insignia_azul_claro_con_sol_navy-1.png"
+                            alt="Logo de Weather Station"
+                        >
+                        <h2>Clima</h2>
+                    </div>
+
+                    <img id="icono-tiempo" alt="Icono del clima">
+
+                    <div id="ubicacion-clima">
+                        <h3 id="ciudad"></h3>
+                        <p id="pais"></p>
+                    </div>
+
+                    <div id="temperatura-clima">
+                        <p id="temperatura"></p>
+                        <p id="descripcion"></p>
+                    </div>
+
+                    <div id="detalles-clima">
+                        <p id="precipitacion"></p>
+                        <p id="humedad"></p>
+                        <p id="viento"></p>
+                    </div>
+
+                    <p id="error-ubicacion"></p>
+                    <p id="error-api"></p>
+
+                </section>
+
+                
+
+            </section>
+
+
+            <!-- ========================================
+                 3. PASSWORD GENERATOR
+            ========================================= -->
+
+            <section id="password-generator">
+
+                <div id="password-titulo">
+                    <img
+                        src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796778818/I%CC%81cono_de_llave_azul_sobre_fondo_degradado.png"
+                        alt="Logo de Password Generator"
+                    >
+                    <h2>Password Generator</h2>
+                </div>
+
+                <p id="secured-password" hidden>
+                    Contraseña segura
+                </p>
 
                 <input
-                    type="range"
-                    id="longitud"
-                    min="12"
-                    max="50"
-                    value="16"
+                    type="password"
+                    id="password"
+                    readonly
+                    placeholder="Tu contraseña aparecerá aquí"
                 >
 
-                <span id="longitud-valor">16</span>
+                <div>
 
-            </div>
+                    <label for="longitud">
+                        Longitud de la contraseña:
+                    </label>
 
-            <button id="generar" type="button">
-                Generar contraseña
-            </button>
+                    <input
+                        type="range"
+                        id="longitud"
+                        min="12"
+                        max="50"
+                        value="16"
+                    >
 
-            <button id="toggle-password" type="button">
-                Mostrar
-            </button>
+                    <span id="longitud-valor">16</span>
 
-            <button id="copy" type="button">
-                Copiar
-            </button>
+                </div>
 
-            <a href="./html/password.html">
-                Ver generador completo
-            </a>
+                <div id="password-buttons">
 
-        </section>
+                    <button id="generar" type="button">
+                        Generar contraseña
+                    </button>
+
+                    <button id="toggle-password" type="button">
+                        Mostrar
+                    </button>
+
+                    <button id="copy" type="button">
+                        Copiar
+                    </button>
+
+                </div>
+
+            </section>
 
 
-        <!-- ========================================
-             5. USEFUL LINKS
-        ========================================= -->
+            <!-- ========================================
+                 4. USEFUL LINKS
+            ========================================= -->
 
-        <section id="caja-links">
+            <section id="caja-links">
 
-            <h2>Useful Links</h2>
+                <div id="links-titulo">
+                    <img
+                        src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796779157/I%CC%81cono_de_enlace_azul_moderno.png"
+                        alt="Logo de Useful Links"
+                    >
+                    <h2>Useful Links</h2>
+                </div>
 
-            <div id="ingresa">
+                
+                <div id="ingresa">
+                    <div class="link-field">
+                        <label for="link-nombre">Título</label>
+                        <input id="link-nombre" type="text" placeholder="Ej. Google">
+                    </div>
 
-                <h3>Agrega un nuevo link</h3>
+                    <div class="link-field">
+                        <label for="link-space">URL</label>
+                        <input id="link-space" type="url" placeholder="https://www.google.com">
+                    </div>
 
-                <label for="link-nombre">Título</label>
+                    <button id="agregar-link" type="button">+ Add Link</button>
+                </div>
 
-                <input
-                    id="link-nombre"
-                    type="text"
-                    placeholder="Ej. Google"
-                >
 
-                <label for="link-space">URL</label>
+                <div id="guardados">
 
-                <input
-                    id="link-space"
-                    type="url"
-                    placeholder="https://www.google.com"
-                >
+                    <h3>
+                        Mis links (
+                        <span id="contador-links">0</span>
+                        )
+                    </h3>
 
-                <button id="agregar-link" type="button">
-                    + Add Link
-                </button>
+                    <div id="links-guardados"></div>
 
-            </div>
+                </div>
 
-            <div id="guardados">
+            </section>
 
-                <h3>
-                    Mis links (
-                    <span id="contador-links">0</span>
-                    )
-                </h3>
-
-                <div id="links-guardados"></div>
-
-            </div>
-
-            <a href="./html/links.html">
-                Ver todos mis links
-            </a>
-
-        </section>
+        </div>
 
     </main>
 
@@ -316,5 +341,6 @@
     <script src="./js/password.js"></script>
     <script src="./js/links.js"></script>
     <script src="./js/background.js"></script>
+
 </body>
 </html>
