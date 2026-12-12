@@ -68,51 +68,70 @@
 
          </header>
 
+        
         <section id="caja-actual">
 
             <p id="error-ubicacion"></p>
             <p id="error-api"></p>
 
-        
-            <h2>Tiempo actual</h2>
-            <img id="icono-tiempo" alt="Icono del clima">
-            <div>
-                <h2 id="ciudad"></h2>
+            <!-- TITLE -->
+            <div id="weather-titulo">
+                <img
+                    src="https://res.cloudinary.com/plxc7nnd/image/upload/v1796391552/Insignia_azul_claro_con_sol_navy-1.png"
+                    alt="Logo de Weather Station"
+                >
+                <div>
+                    <h2>Weather Station</h2>
+                    <p>Información meteorológica actual</p>
+                </div>
             </div>
-            <div>
-                <p id="pais"></p>
-            </div>
-            <div>
-                <p id="temperatura"></p>
-            </div>
-            <div>
-                <p id="descripcion"></p>
-            </div>
-            <div>
-                <p id="precipitacion"></p>
-            </div>
-            <div>
-                <p id="humedad"></p>
-            </div>
-            <div>
-                <p id="viento"></p>
-            </div>
-        </section>
-        <section id="caja-pronostico">
-            <div id="fecha"></div>
-            <div>
-                <h2 id="pronostico">Pronóstico por horas</h2>
-            </div>
-            
-            
-            <div id="tarjetas">
+
+            <!-- MAIN WEATHER -->
+            <div id="weather-resumen">
+
+                <img id="icono-tiempo" alt="Icono del clima">
+
+                <div id="weather-principal">
+                    <h2 id="ciudad"></h2>
+                    <p id="pais"></p>
+                    <p id="temperatura"></p>
+                    <p id="descripcion"></p>
+                </div>
 
             </div>
-            
+
+            <!-- WEATHER DETAILS -->
+            <div id="weather-detalles">
+
+                <div class="weather-detail">
+                    <p id="precipitacion"></p>
+                </div>
+
+                <div class="weather-detail">
+                    <p id="humedad"></p>
+                </div>
+
+                <div class="weather-detail">
+                    <p id="viento"></p>
+                </div>
+
+            </div>
+
         </section>
+
+        <section id="caja-pronostico">
+
+            <div id="pronostico-titulo">
+                <h2 id="pronostico">Pronóstico por horas</h2>
+                <p id="fecha"></p>
+            </div>
+
+            <div id="tarjetas"></div>
+
+        </section>
+
     </main>
     <script src="../js/weather.js"></script>
-    <script src="./js/background.js"></script>
     <script src="../js/background.js"></script>
 </body>
 </html>
