@@ -96,6 +96,21 @@
     gap: 12px;
 }
 
+/* Greeting and dynamic message */
+
+#texto-saludo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#mensaje {
+    font-size: 11px;
+    color: var(--ocean-blue);
+    line-height: 1.4;
+    max-width: 230px;
+}
+
 /* TIME OF DAY ICON */
 
 #icono-dia {
@@ -653,8 +668,8 @@
     }
 
     .dashboard-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 15px;
+    grid-template-columns: 1fr;
+    gap: 18px;
     }
 
     .dashboard-grid > section {
@@ -814,64 +829,66 @@
     }
 
     #reloj-info {
-        align-items: flex-start;
+    align-items: flex-start;
+    gap: 15px;
     }
 
     #mensaje-caja {
-        gap: 7px;
+        min-width: 0;
+        flex: 1;
     }
 
-    #icono-dia img {
-        width: 30px;
-        height: 30px;
+    #texto-saludo {
+        min-width: 0;
     }
 
-    #saludo {
-        font-size: 14px;
+    #mensaje {
+        max-width: 100%;
+        font-size: 12px;
     }
 
     #fecha-caja {
-        font-size: 12px;
-        gap: 5px;
+        flex-shrink: 0;
     }
 
-    #fecha-caja img {
-        width: 18px;
-        height: 18px;
-    }
+    /* HEADER */
+    #header {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
 
-    /* WEATHER */
-
-    #weather-titulo img,
-    #password-titulo img,
-    #links-titulo img {
-        width: 40px;
-        height: 40px;
+    .header-navigation {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
     }
+    /* WEATHER - TABLET AND MOBILE */
 
     #caja-actual {
-        grid-template-columns: 70px minmax(0, 1fr);
-        gap: 8px;
-    }
-
-    #icono-tiempo {
-        width: 65px;
-        height: 65px;
+        grid-template-columns: 90px minmax(0, 1fr);
+        gap: 12px;
     }
 
     #ciudad {
-        font-size: 17px;
+        font-size: 19px;
+        overflow-wrap: break-word;
     }
 
     #temperatura {
-        font-size: 24px;
+        font-size: 30px;
     }
 
     #detalles-clima {
-        grid-template-columns: 1fr;
-        gap: 10px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 5px;
     }
 
+    #detalles-clima p {
+        font-size: 11px;
+        overflow-wrap: break-word;
+    }
     /* PASSWORD */
 
     #password-generator,

@@ -191,3 +191,71 @@ body {
     font-weight: 700;
     letter-spacing: 0.2px;
 }
+
+
+/* ========================================
+   GLOBAL RESPONSIVE HEADER - MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+        align-items: flex-start;
+    }
+
+    #dashboard {
+        width: 100%;
+        min-height: auto;
+        padding: 15px;
+        border-radius: 22px;
+        box-sizing: border-box;
+    }
+
+    #header {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 12px;
+        margin-bottom: 20px;
+    }
+
+    .header-back a {
+        justify-content: center;
+    }
+
+    .header-navigation {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        width: 100%;
+        gap: 5px;
+    }
+
+    .header-navigation a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        min-width: 0;
+    }
+
+    #header .header-navigation img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .header-navigation span {
+        font-size: 11px;
+        text-align: center;
+    }
+
+    #volverimg {
+        width: 35px;
+        height: 35px;
+    }
+
+    .header-back span {
+        font-size: 17px;
+    }
+}
